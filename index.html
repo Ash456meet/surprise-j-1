@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Surprise</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <audio id="bg-music" src="music.mp3" loop></audio>
+
+  <div class="container">
+    <h1 class="title">🎉 Happy Birthday, My Love! 🎉</h1>
+    <button id="reveal-btn">Click for a Surprise 💖</button>
+    <div class="surprise hidden">
+      <h2>💌 You are the best thing in my life 💌</h2>
+      
+   <!-- Interactive Gift -->
+   <div class="gift-box">
+    <img src="gift.png" alt="Gift Box" class="gift" id="gift">
+  
+    <div class="greeting-card hidden" id="card">
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="capybara.png" alt="Capybara Cartoon" />
+          <p>Tap to Open 💌</p>
+        </div>
+        <div class="card-back">
+          <h3>💖 Happy Birthday! 💖</h3>
+          <p>You make my world brighter every single day.<br>
+             I’m so lucky to have you in my life! 🎁 My wish for you is not only words, its my feelings and my love for you. thank you for being there for me.❣️
+          </p>
+        </div>
+      </div>
+    </div>
+    
+  
+
+  <canvas id="confetti"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
